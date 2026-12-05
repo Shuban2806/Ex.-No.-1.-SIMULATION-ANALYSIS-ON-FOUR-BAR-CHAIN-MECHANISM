@@ -21,6 +21,11 @@ To determine the acceleration of four bar linkages given, input is crank(ω2) an
 
 ## PROCEDURE:
 
+1.Open the Virtual Labs simulation for the four bar chain mechanism and enter the link lengths (r1 = 80 mm, r2 = 40 mm, r3 = 80 mm, r4 = 80 mm).
+2.Set the input angular velocity of the crank (ω2 = 1 rad/s) using the slider or the input box.
+3.Run the simulation and observe the position, velocity and acceleration diagrams of the mechanism.
+4.Note the values of angle, angular velocity, linear velocity and acceleration for each link from the output table, and record them in the README.
+
 <img width="1006" height="513" alt="image" src="https://github.com/user-attachments/assets/a843e2fa-a2e3-423b-8283-919057f97874" />
 
 
